@@ -20,8 +20,8 @@ import BotpressWebchat from "./BotpressWebchat";
 function App() {
   return (
     <CartProvider>
- <AllCompo/> 
- <Silder/>
+<AllCompo/>
+<Silder/>
 <FtcoIntro/>
 <FtcoAbout/>
 <FtcoSection/>
@@ -34,7 +34,7 @@ function App() {
 <FtcoSec11/>
 <FtcoAppointment/>
 <Footer/>
-<Animate/> 
+<Animate/>
 <BotpressWebchat/>
     </CartProvider>
   )
